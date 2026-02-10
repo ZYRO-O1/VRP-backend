@@ -1,6 +1,6 @@
 package com.vehiclerent.controller;
 
-import com.vehiclerent.dto.VehicleRequest;
+import com.vehiclerent.dto.request.VehicleRequest;
 import com.vehiclerent.service.VehicleService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

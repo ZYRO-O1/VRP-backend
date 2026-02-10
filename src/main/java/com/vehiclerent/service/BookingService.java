@@ -1,6 +1,6 @@
 package com.vehiclerent.service;
 
-import com.vehiclerent.dto.BookingRequest;
+import com.vehiclerent.dto.request.BookingRequest;
 import com.vehiclerent.repository.BookingRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
