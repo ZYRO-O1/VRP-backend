@@ -1,7 +1,7 @@
 package com.vehiclerent.controller;
 
-import com.vehiclerent.dto.LoginRequest;
-import com.vehiclerent.dto.RegisterRequest;
+import com.vehiclerent.dto.request.LoginRequest;
+import com.vehiclerent.dto.request.RegisterRequest;
 import com.vehiclerent.service.AuthService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

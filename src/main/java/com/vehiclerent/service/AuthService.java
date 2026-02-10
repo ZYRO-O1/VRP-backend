@@ -1,7 +1,7 @@
 package com.vehiclerent.service;
 
-import com.vehiclerent.dto.LoginRequest;
-import com.vehiclerent.dto.RegisterRequest;
+import com.vehiclerent.dto.request.LoginRequest;
+import com.vehiclerent.dto.request.RegisterRequest;
 import org.springframework.stereotype.Service;
 
 @Service

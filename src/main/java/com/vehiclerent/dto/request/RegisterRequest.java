@@ -1,4 +1,4 @@
-package com.vehiclerent.dto;
+package com.vehiclerent.dto.request;
 
 import com.vehiclerent.model.UserRole;
 import lombok.Data;
